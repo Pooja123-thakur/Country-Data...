@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f5f5fa 0%, #e0e4ea 100%);
+    padding: 2rem;
+    min-height: 100vh;
+    color: #243a6a;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+    border: 1px solid #e0e4ea;
+}
+
+h1 {
+    color: #243a6a;
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #243a6a;
+}
+
+input, select {
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 1rem;
+    border: 2px solid #e0e4ea;
+    border-radius: 6px;
+    transition: border-color 0.3s ease;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #0050a8;
+}
+
+.submit-btn {
+    width: 100%;
+    background: #0050a8;
+    color: #fff;
+    border: none;
+    padding: 0.75rem;
+    font-size: 1.1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-weight: 600;
+}
+
+.submit-btn:hover {
+    background: #002b63;
+}
+
+#result {
+    margin-top: 2rem;
+}
+
+.consulate-card {
+    background: #f7fafc;
+    border: 1px solid #e0e4ea;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-top: 1rem;
+    border-left: 4px solid #0050a8;
+}
+
+.consulate-card h3 {
+    color: #243a6a;
+    margin-bottom: 1rem;
+}
+
+.consulate-card p {
+    margin-bottom: 0.5rem;
+    text-align: left;
+}
+
+.contact-info {
+    background: #fff;
+    padding: 1rem;
+    border-radius: 6px;
+    margin: 1rem 0;
+}
+
+.visa-portal-link {
+    display: inline-block;
+    background: #243a6a;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 1rem;
+    transition: background 0.3s ease;
+    font-weight: 600;
+}
+
+.visa-portal-link:hover {
+    background: #1a2a4a;
+    text-decoration: none;
+}
+
+.hours-note {
+    font-style: italic;
+    color: #666;
+    margin-top: 1rem;
+    padding: 1rem;
+    background: #fff;
+    border-radius: 6px;
+    border-left: 3px solid #0050a8;
+}
+
+.no-results {
+    background: #fff3f3;
+    border: 1px solid #ffcdd2;
+    border-radius: 8px;
+    padding: 1.5rem;
+    text-align: center;
+    color: #d32f2f;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 1rem;
+    }
+    
+    .container {
+        padding: 1.5rem;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+}

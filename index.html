@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Schengen Visa Consulate Finder (USA)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Schengen Visa Consulate Finder (USA)</h1>
+        <p>Enter the Schengen country you plan to visit and your state of residence in the USA. We will show you the nearest consulate/embassy for your visa application.</p>
+        
+        <form id="visaForm">
+            <div class="form-group">
+                <label for="country">Country to visit (Schengen Area):</label>
+                <select id="country" name="country" required>
+                    <option value="" disabled selected>Choose Country</option>
+                    <option value="France">France</option>
+                    <option value="Germany">Germany</option>
+                    <option value="Italy">Italy</option>
+                    <option value="Spain">Spain</option>
+                    <option value="Portugal">Portugal</option>
+                    <option value="Netherlands">Netherlands</option>
+                    <option value="Belgium">Belgium</option>
+                    <option value="Switzerland">Switzerland</option>
+                    <option value="Sweden">Sweden</option>
+                    <option value="Norway">Norway</option>
+                    <option value="Denmark">Denmark</option>
+                    <option value="Finland">Finland</option>
+                    <option value="Austria">Austria</option>
+                    <option value="Greece">Greece</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="state">Your U.S. State:</label>
+                <input list="usStates" id="state" name="state" placeholder="e.g., California" required>
+                <datalist id="usStates">
+                    <option value="Alabama"><option value="Alaska"><option value="Arizona"><option value="Arkansas">
+                    <option value="California"><option value="Colorado"><option value="Connecticut"><option value="Delaware">
+                    <option value="District of Columbia"><option value="Florida"><option value="Georgia"><option value="Hawaii">
+                    <option value="Idaho"><option value="Illinois"><option value="Indiana"><option value="Iowa">
+                    <option value="Kansas"><option value="Kentucky"><option value="Louisiana"><option value="Maine">
+                    <option value="Maryland"><option value="Massachusetts"><option value="Michigan"><option value="Minnesota">
+                    <option value="Mississippi"><option value="Missouri"><option value="Montana"><option value="Nebraska">
+                    <option value="Nevada"><option value="New Hampshire"><option value="New Jersey"><option value="New Mexico">
+                    <option value="New York"><option value="North Carolina"><option value="North Dakota"><option value="Ohio">
+                    <option value="Oklahoma"><option value="Oregon"><option value="Pennsylvania"><option value="Rhode Island">
+                    <option value="South Carolina"><option value="South Dakota"><option value="Tennessee"><option value="Texas">
+                    <option value="Utah"><option value="Vermont"><option value="Virginia"><option value="Washington">
+                    <option value="West Virginia"><option value="Wisconsin"><option value="Wyoming">
+                    <option value="Puerto Rico"><option value="U.S. Virgin Islands">
+                </datalist>
+            </div>
+
+            <button type="submit" class="submit-btn">Find Consulate</button>
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+    <!-- Load the data and main application logic -->
+    <script src="consulates.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
